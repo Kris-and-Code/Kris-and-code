@@ -1,6 +1,6 @@
 # Hi, I'm Krishnendu (Krish) 👋
 
-**Full-Stack AI Developer** based in Germany — building intelligent systems
+**AI Developer** based in Germany — building intelligent systems
 that work in production, not just in notebooks.
 
 M.Eng. Software Engineering · Previously at Harms Nutricare GmbH, and Siemens AG · Open to new roles
